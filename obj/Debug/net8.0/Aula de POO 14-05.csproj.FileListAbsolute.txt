@@ -1,0 +1,14 @@
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\bin\Debug\net8.0\Aula de POO 14-05.exe
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\bin\Debug\net8.0\Aula de POO 14-05.deps.json
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\bin\Debug\net8.0\Aula de POO 14-05.runtimeconfig.json
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\bin\Debug\net8.0\Aula de POO 14-05.dll
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\bin\Debug\net8.0\Aula de POO 14-05.pdb
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.AssemblyInfoInputs.cache
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.AssemblyInfo.cs
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.csproj.CoreCompileInputs.cache
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.dll
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\refint\Aula de POO 14-05.dll
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.pdb
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\Aula de POO 14-05.genruntimeconfig.cache
+C:\Users\432291624\Documents\Conteúdos\Aula de POO 14-05\obj\Debug\net8.0\ref\Aula de POO 14-05.dll
